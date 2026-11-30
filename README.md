@@ -12,7 +12,8 @@ compliance, agentic workflows, financial systems, and anywhere you need
 **"this happened and nobody tampered with it"**.
 
 ```bash
-pip install tiny-audit
+# From GitHub (recommended -- not yet on PyPI)
+pip install https://github.com/hussain-alsaibai/tiny-audit.git
 ```
 
 ## Why?
