@@ -13,7 +13,7 @@ compliance, agentic workflows, financial systems, and anywhere you need
 
 ```bash
 # From GitHub (recommended -- not yet on PyPI)
-pip install https://github.com/hussain-alsaibai/tiny-audit.git
+pip install git+https://github.com/hussain-alsaibai/tiny-audit.git
 ```
 
 ## Why?
